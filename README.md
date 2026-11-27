@@ -48,3 +48,14 @@ Here is the proof of the AI agents successfully executing the workflow sequntial
 2. Download the local model:
    ```bash
    ollama pull llama3.2:1b
+
+# Web interface Streamlit UI output
+
+<img width="959" height="539" alt="UI streamlit" src="https://github.com/user-attachments/assets/855862f8-7fac-4447-8b19-28b5d24de2e9" />
+
+<img width="959" height="539" alt="UI streamlit output 1" src="https://github.com/user-attachments/assets/acf5dc08-0649-4d2a-8f58-11ef80e4ca1c" />
+
+<img width="959" height="539" alt="UI streamlit output 3" src="https://github.com/user-attachments/assets/4742809c-1e2e-41b9-8ddb-e8fafbcc3bff" />
+
+
+
