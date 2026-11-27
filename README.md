@@ -15,6 +15,19 @@ The system utilizes four distinct agents, each with a specific role, managed by 
 
 The agents operate in a sequential workflow, meaning the output of one agent is automatically passed as context to the next.
 
+# Backend Execution Proof
+
+Here is the proof of the AI agents successfully executing the workflow sequntially in the terminal
+
+# Agent Task Completion
+
+<img width="659" height="234" alt="terminal agent output screenshot" src="https://github.com/user-attachments/assets/63bb7bfa-36c1-4ee5-a3a5-1723a23e7d70" />
+
+# Final terminal output
+
+<img width="572" height="172" alt="terminal report output screenshot" src="https://github.com/user-attachments/assets/20e6d51f-747f-4080-8163-e0e409e17037" />
+
+
 # Tech Stack
 - Agent Framework: CrewAI
 - Local LLM Engine: Ollama (using the llama3.2:1b model)
