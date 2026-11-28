@@ -1,4 +1,4 @@
-# Multi-Agent Market Research System
+# Multi Agent Market Research System
 
 An AI-powered market research tool that automates the work of a full research team. Built with CrewAI, Ollama, and Streamlit, this application runs entirely locally on your own computer, meaning no paid API keys are required.
 
